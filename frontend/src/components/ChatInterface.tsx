@@ -556,8 +556,8 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ onClose, onHabitsAdded, o
 
       if (!plan || !planBlock) {
         return (
-          <div>
-            <div className="prose prose-sm max-w-none dark:prose-invert">
+          <div className="space-y-3">
+            <div className="prose prose-sm max-w-none dark:prose-invert leading-relaxed break-words">
               <ReactMarkdown>{displayContent}</ReactMarkdown>
             </div>
             {renderReplies(replies)}
@@ -574,8 +574,8 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ onClose, onHabitsAdded, o
       const planDescription = Array.isArray(plan) ? '' : (plan.description ?? '');
 
       return (
-        <div>
-          <div className="prose prose-sm max-w-none dark:prose-invert">
+        <div className="space-y-3">
+          <div className="prose prose-sm max-w-none dark:prose-invert leading-relaxed break-words">
             <ReactMarkdown>{textBefore}</ReactMarkdown>
           </div>
 
@@ -628,10 +628,9 @@ const ChatInterface: React.FC<ChatInterfaceProps> = ({ onClose, onHabitsAdded, o
             </div>
           </div>
 
-          <div className="prose prose-sm max-w-none dark:prose-invert">
+          <div className="prose prose-sm max-w-none dark:prose-invert leading-relaxed break-words">
             <ReactMarkdown>{textAfter}</ReactMarkdown>
           </div>
-
           {renderReplies(replies)}
         </div>
       );
